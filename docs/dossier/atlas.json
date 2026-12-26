@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "repository": "jumpstartscaling/Token-Factory-Jump-OS",
+  "repository_id": 1351633616,
+  "revision": "050ad370bf657ab941f0a607feccb85d13500ccc",
+  "scope": "Pinned repository source and inventory",
+  "owner": null,
+  "authority_state": "none",
+  "deployment_verified": false,
+  "atlas": [
+    {
+      "id": "op.1",
+      "kind": "operation",
+      "name": "Set default frontend query behavior",
+      "evidence": [
+        "e.1.code",
+        "e.1.machine",
+        "e.1.human"
+      ]
+    },
+    {
+      "id": "asset",
+      "kind": "subsystem",
+      "name": "Assets and data",
+      "purpose": "The ledger classifies 270 paths under assets and data at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 270
+    },
+    {
+      "id": "cfg",
+      "kind": "subsystem",
+      "name": "Project and build definitions",
+      "purpose": "The ledger classifies 73 paths under project and build definitions at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 73
+    },
+    {
+      "id": "doc",
+      "kind": "subsystem",
+      "name": "Documentation",
+      "purpose": "The ledger classifies 366 paths under documentation at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 366
+    },
+    {
+      "id": "other",
+      "kind": "subsystem",
+      "name": "Other tracked objects",
+      "purpose": "The ledger classifies 77 paths under other tracked objects at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 77
+    },
+    {
+      "id": "src",
+      "kind": "subsystem",
+      "name": "Implementation files",
+      "purpose": "The ledger classifies 196 paths under implementation files at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 196
+    },
+    {
+      "id": "test",
+      "kind": "subsystem",
+      "name": "Checks and examples",
+      "purpose": "The ledger classifies 33 paths under checks and examples at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 33
+    },
+    {
+      "id": "trace1",
+      "kind": "subsystem",
+      "name": "rag/content-gen-pipeline-qdrant/frontend/src/index.js",
+      "purpose": "Retry a failed query once and avoid automatic refreshes when the window regains focus.",
+      "owner": "Pending review",
+      "entry": "rag/content-gen-pipeline-qdrant/frontend/src/index.js",
+      "callers": "Caller identity unverified",
+      "dependencies": "Pinned source evidence",
+      "outputs": "See operation records",
+      "trace": [
+        "e.1.code",
+        "e.1.machine",
+        "e.1.human"
+      ],
+      "path_count": 1
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e.tree",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/Token-Factory-Jump-OS/tree/050ad370bf657ab941f0a607feccb85d13500ccc",
+      "claim": "The checked tree contains 1016 tracked paths."
+    },
+    {
+      "id": "e.commit",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/Token-Factory-Jump-OS/commit/050ad370bf657ab941f0a607feccb85d13500ccc",
+      "claim": "The pinned commit names tree 565cda00697317c4d0a49a47de54a19fc4a112a1."
+    },
+    {
+      "id": "e.inventory",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/Token-Factory-Jump-OS/tree/050ad370bf657ab941f0a607feccb85d13500ccc",
+      "claim": "The coverage ledger groups all 1016 tracked paths by subsystem at this revision."
+    },
+    {
+      "id": "e.1.code",
+      "kind": "source",
+      "repository": "jumpstartscaling/Token-Factory-Jump-OS",
+      "revision": "050ad370bf657ab941f0a607feccb85d13500ccc",
+      "path": "rag/content-gen-pipeline-qdrant/frontend/src/index.js",
+      "start_line": 9,
+      "end_line": 9,
+      "anchor": "const queryClient = new QueryClient(",
+      "url": "https://github.com/jumpstartscaling/Token-Factory-Jump-OS/blob/050ad370bf657ab941f0a607feccb85d13500ccc/rag/content-gen-pipeline-qdrant/frontend/src/index.js#L9-L9"
+    },
+    {
+      "id": "e.1.machine",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/Token-Factory-Jump-OS/blob/050ad370bf657ab941f0a607feccb85d13500ccc/rag/content-gen-pipeline-qdrant/frontend/src/index.js#L12",
+      "claim": "The query defaults set retry to 1 and refetchOnWindowFocus to false.",
+      "basis": "Pinned source or its documentation"
+    },
+    {
+      "id": "e.1.human",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/Token-Factory-Jump-OS/blob/050ad370bf657ab941f0a607feccb85d13500ccc/rag/content-gen-pipeline-qdrant/frontend/src/index.js#L13",
+      "claim": "Retry a failed query once and avoid automatic refreshes when the window regains focus.",
+      "basis": "Pinned source or its documentation"
+    }
+  ],
+  "relations": [
+    {
+      "id": "link.1",
+      "from": "trace1",
+      "to": "op.1",
+      "predicate": "CONTAINS",
+      "claim": "Set default frontend query behavior",
+      "scope": "jumpstartscaling/Token-Factory-Jump-OS@050ad370bf657ab941f0a607feccb85d13500ccc",
+      "limitation": "Pinned source only. Runtime unverified.",
+      "evidence": [
+        "e.1.code",
+        "e.1.machine",
+        "e.1.human"
+      ],
+      "truth_class": "declared",
+      "authority_state": "none",
+      "harris_anchor_lane": "code-harris",
+      "source_revision": "050ad370bf657ab941f0a607feccb85d13500ccc"
+    }
+  ],
+  "findings": [],
+  "boundaries": [
+    {
+      "source": "trace1",
+      "target": "Owner runtime or consuming service",
+      "contract": "The query defaults set retry to 1 and refetchOnWindowFocus to false.",
+      "gap": "The source establishes a candidate operation. Its running consumer and revision have not been verified.",
+      "evidence": [
+        "e.1.code",
+        "e.1.machine",
+        "e.1.human"
+      ]
+    }
+  ],
+  "lineage": [],
+  "source_review": {
+    "repository_id": 1351633616,
+    "repository": "jumpstartscaling/Token-Factory-Jump-OS",
+    "revision": "050ad370bf657ab941f0a607feccb85d13500ccc",
+    "tree": "565cda00697317c4d0a49a47de54a19fc4a112a1",
+    "source": "https://github.com/jumpstartscaling/Token-Factory-Jump-OS/tree/050ad370bf657ab941f0a607feccb85d13500ccc",
+    "tracked_paths": 1016,
+    "operations": [
+      {
+        "operation": "Set default frontend query behavior",
+        "source": "https://github.com/jumpstartscaling/Token-Factory-Jump-OS/blob/050ad370bf657ab941f0a607feccb85d13500ccc/rag/content-gen-pipeline-qdrant/frontend/src/index.js#L9-L9",
+        "folder": "https://github.com/jumpstartscaling/Token-Factory-Jump-OS/tree/050ad370bf657ab941f0a607feccb85d13500ccc/rag/content-gen-pipeline-qdrant/frontend/src",
+        "line": 9
+      }
+    ],
+    "skills": [
+      "Repository identification",
+      "Git tree reconciliation",
+      "Dossier verification",
+      "Exact-line source review",
+      "Harris evidence tracing"
+    ],
+    "tools": [
+      "Git",
+      "GitHub",
+      "Python 3",
+      "nl",
+      "sed"
+    ],
+    "commands": [
+      {
+        "purpose": "Confirm the reviewed tree",
+        "command": "git rev-parse 050ad370bf657ab941f0a607feccb85d13500ccc^{tree}"
+      },
+      {
+        "purpose": "Count tracked entries",
+        "command": "git ls-tree -r -z --name-only 050ad370bf657ab941f0a607feccb85d13500ccc | python3 -c \"import sys; print(sys.stdin.buffer.read().count(bytes([0])))\""
+      },
+      {
+        "purpose": "Read set default frontend query behavior",
+        "command": "git show 050ad370bf657ab941f0a607feccb85d13500ccc:rag/content-gen-pipeline-qdrant/frontend/src/index.js | nl -ba | sed -n '7,11p'"
+      },
+      {
+        "purpose": "Check the dossier JSON",
+        "command": "python3 -m json.tool docs/dossier/atlas.json >/dev/null && python3 -m json.tool docs/dossier/coverage.json >/dev/null"
+      }
+    ],
+    "usage": "source review",
+    "deployment_verified": false
+  }
+}

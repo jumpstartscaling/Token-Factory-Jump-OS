@@ -217,5 +217,55 @@
       ]
     }
   ],
-  "lineage": []
+  "lineage": [],
+  "source_review": {
+    "repository_id": 1351633616,
+    "repository": "jumpstartscaling/Token-Factory-Jump-OS",
+    "revision": "050ad370bf657ab941f0a607feccb85d13500ccc",
+    "tree": "565cda00697317c4d0a49a47de54a19fc4a112a1",
+    "source": "https://github.com/jumpstartscaling/Token-Factory-Jump-OS/tree/050ad370bf657ab941f0a607feccb85d13500ccc",
+    "tracked_paths": 1016,
+    "operations": [
+      {
+        "operation": "Set default frontend query behavior",
+        "source": "https://github.com/jumpstartscaling/Token-Factory-Jump-OS/blob/050ad370bf657ab941f0a607feccb85d13500ccc/rag/content-gen-pipeline-qdrant/frontend/src/index.js#L9-L9",
+        "folder": "https://github.com/jumpstartscaling/Token-Factory-Jump-OS/tree/050ad370bf657ab941f0a607feccb85d13500ccc/rag/content-gen-pipeline-qdrant/frontend/src",
+        "line": 9
+      }
+    ],
+    "skills": [
+      "Repository identification",
+      "Git tree reconciliation",
+      "Dossier verification",
+      "Exact-line source review",
+      "Harris evidence tracing"
+    ],
+    "tools": [
+      "Git",
+      "GitHub",
+      "Python 3",
+      "nl",
+      "sed"
+    ],
+    "commands": [
+      {
+        "purpose": "Confirm the reviewed tree",
+        "command": "git rev-parse 050ad370bf657ab941f0a607feccb85d13500ccc^{tree}"
+      },
+      {
+        "purpose": "Count tracked entries",
+        "command": "git ls-tree -r -z --name-only 050ad370bf657ab941f0a607feccb85d13500ccc | python3 -c \"import sys; print(sys.stdin.buffer.read().count(bytes([0])))\""
+      },
+      {
+        "purpose": "Read set default frontend query behavior",
+        "command": "git show 050ad370bf657ab941f0a607feccb85d13500ccc:rag/content-gen-pipeline-qdrant/frontend/src/index.js | nl -ba | sed -n '7,11p'"
+      },
+      {
+        "purpose": "Check the dossier JSON",
+        "command": "python3 -m json.tool docs/dossier/atlas.json >/dev/null && python3 -m json.tool docs/dossier/coverage.json >/dev/null"
+      }
+    ],
+    "usage": "source review",
+    "deployment_verified": false
+  }
 }
